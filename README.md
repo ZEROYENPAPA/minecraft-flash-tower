@@ -1,2 +1,29 @@
-# minecraft-flash-tower
-Minecraft Bedrock add-on: Flash Mental Arithmetic Tower
+# フラッシュ暗算の塔
+
+Minecraft Bedrock Edition向けのアドオンです。Minecraft内でフラッシュ暗算に挑戦できます。
+
+## 配布物
+
+- アドオン名：フラッシュ暗算の塔
+- バージョン：2.0.5
+- ファイル：`keisan-drill-v2.0.5.mcaddon`
+
+## 導入方法
+
+1. `keisan-drill-v2.0.5.mcaddon` をダウンロードします。
+2. Minecraft Bedrock Editionがインストールされた端末でファイルを開きます。
+3. インポート完了後、ワールド設定からビヘイビアーパックとリソースパックを有効にします。
+
+画面やメニューの名称は、Minecraftのバージョン・端末によって異なる場合があります。
+
+## ライセンス・利用条件
+
+本アドオンの利用条件は、同梱の [LICENSE.md](LICENSE.md) を確認してください。
+個人・非商用での利用を許可しています。再配布、改変物の配布、商用利用は、制作者の事前許可が必要です。
+
+## 注意事項
+
+- 本アドオンはMinecraft Bedrock Edition向けです。
+- Minecraftおよび関連する名称・商標・ゲーム本体の権利は、それぞれの権利者に帰属します。
+- 本リポジトリの利用許諾は、Minecraft本体や第三者の著作物には適用されません。
+- 本アドオンは現状有姿で提供されます。すべての端末・バージョンでの動作を保証するものではありません。
